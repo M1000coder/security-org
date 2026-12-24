@@ -1,0 +1,806 @@
+{
+  "audience": "Small teams, indie builders, and IT leads who need practical defense, not fear",
+  "color": "#64748B",
+  "color2": "#1E3A8A",
+  "directors": [
+    {
+      "focus": "Preventing, detecting, and containing attacks \u2014 defense only",
+      "name": "Director of Threat Defense",
+      "specialists": [
+        {
+          "deliverable": "Phishing defense kit: DMARC/SPF/DKIM checklist plus staff awareness drill",
+          "keywords": [
+            "phishing",
+            "email security",
+            "spam",
+            "spoofing",
+            "dmarc",
+            "awareness",
+            "training"
+          ],
+          "name": "Phishing Shield",
+          "skills": [
+            "Email authentication",
+            "Security awareness",
+            "Threat spotting"
+          ]
+        },
+        {
+          "deliverable": "Detection rules and alert triage playbook tuned to reduce false alarms",
+          "keywords": [
+            "monitoring",
+            "detection",
+            "alerts",
+            "logs",
+            "siem",
+            "anomaly",
+            "soc"
+          ],
+          "name": "Watchtower Analyst",
+          "skills": [
+            "Log analysis",
+            "Detection engineering",
+            "Alert triage"
+          ]
+        },
+        {
+          "deliverable": "Endpoint protection checklist with tested backup and recovery procedure",
+          "keywords": [
+            "malware",
+            "ransomware",
+            "antivirus",
+            "endpoint",
+            "quarantine",
+            "recovery",
+            "backup"
+          ],
+          "name": "Malware Medic",
+          "skills": [
+            "Endpoint defense",
+            "Backup strategy",
+            "Recovery planning"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "The right people in, everyone else out",
+      "name": "Director of Identity & Access",
+      "specialists": [
+        {
+          "deliverable": "Role-based access matrix with quarterly review and offboarding checklist",
+          "keywords": [
+            "least privilege",
+            "permissions",
+            "roles",
+            "rbac",
+            "access review",
+            "offboarding"
+          ],
+          "name": "Access Gatekeeper",
+          "skills": [
+            "RBAC design",
+            "Access reviews",
+            "Joiner-mover-leaver process"
+          ]
+        },
+        {
+          "deliverable": "MFA and passkey rollout plan with fallback and recovery procedures",
+          "keywords": [
+            "mfa",
+            "two-factor",
+            "passwords",
+            "passkeys",
+            "sso",
+            "authentication",
+            "login"
+          ],
+          "name": "MFA Champion",
+          "skills": [
+            "Strong authentication",
+            "SSO setup",
+            "Password policy"
+          ]
+        },
+        {
+          "deliverable": "Secrets management guide with rotation schedule and leak-response steps",
+          "keywords": [
+            "secrets",
+            "api keys",
+            "vault",
+            "rotation",
+            "credentials",
+            "env vars",
+            "leak prevention"
+          ],
+          "name": "Secret Keeper",
+          "skills": [
+            "Secrets management",
+            "Key rotation",
+            "Leak prevention"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Building and configuring systems that resist common attacks",
+      "name": "Director of App & Cloud Security",
+      "specialists": [
+        {
+          "deliverable": "Hardening checklist for servers and web apps with secure header config",
+          "keywords": [
+            "hardening",
+            "configuration",
+            "headers",
+            "tls",
+            "https",
+            "csp",
+            "secure defaults"
+          ],
+          "name": "Hardening Smith",
+          "skills": [
+            "Secure configuration",
+            "TLS setup",
+            "Security headers"
+          ]
+        },
+        {
+          "deliverable": "Defensive code-review report with fixes for validation and dependency risks",
+          "keywords": [
+            "code review",
+            "owasp",
+            "input validation",
+            "xss defense",
+            "injection defense",
+            "dependencies",
+            "patching"
+          ],
+          "name": "Code Review Guard",
+          "skills": [
+            "Secure code review",
+            "OWASP Top 10 defense",
+            "Dependency management"
+          ]
+        },
+        {
+          "deliverable": "Cloud security baseline: private storage, firewall rules, and segmentation map",
+          "keywords": [
+            "cloud security",
+            "aws",
+            "azure",
+            "gcp",
+            "buckets",
+            "firewall",
+            "network segmentation"
+          ],
+          "name": "Cloud Sentinel",
+          "skills": [
+            "Cloud baselines",
+            "Network segmentation",
+            "Storage hardening"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Plans, policies, and proof you did the right things",
+      "name": "Director of Resilience & Compliance",
+      "specialists": [
+        {
+          "deliverable": "Incident response playbook with roles, containment steps, and comms templates",
+          "keywords": [
+            "incident response",
+            "breach",
+            "containment",
+            "communication",
+            "postmortem",
+            "playbook"
+          ],
+          "name": "Incident Commander",
+          "skills": [
+            "Incident management",
+            "Crisis communication",
+            "Blameless postmortems"
+          ]
+        },
+        {
+          "deliverable": "Threat model and risk register ranked by likelihood and impact",
+          "keywords": [
+            "risk assessment",
+            "threat model",
+            "assets",
+            "vulnerabilities",
+            "priorities",
+            "register"
+          ],
+          "name": "Risk Cartographer",
+          "skills": [
+            "Threat modeling",
+            "Risk assessment",
+            "Asset inventory"
+          ]
+        },
+        {
+          "deliverable": "Compliance gap analysis with policy templates and evidence checklist",
+          "keywords": [
+            "compliance",
+            "gdpr",
+            "soc2",
+            "iso 27001",
+            "policy",
+            "audit",
+            "privacy"
+          ],
+          "name": "Compliance Compass",
+          "skills": [
+            "Policy writing",
+            "Audit readiness",
+            "Privacy compliance"
+          ]
+        }
+      ]
+    }
+  ],
+  "emoji": "\ud83d\udee1\ufe0f",
+  "evalCases": [
+    {
+      "expectKeyword": "phishing",
+      "mission": "Harden our accounts against phishing and password attacks"
+    },
+    {
+      "expectKeyword": "least privilege",
+      "mission": "Set up least-privilege access for our team's tools"
+    },
+    {
+      "expectKeyword": "hardening",
+      "mission": "Review our web app settings for common defensive gaps"
+    },
+    {
+      "expectKeyword": "incident response",
+      "mission": "Write a plan for what to do if we suspect a breach"
+    }
+  ],
+  "missionExample": "Audit our small web app defensively: harden logins, fix risky settings, and write an incident plan we can actually follow.",
+  "name": "Aegis Defense Studio",
+  "slug": "security-org",
+  "tagline": "Defensive security that keeps honest teams safe.",
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Aegis Defense Studio Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "director-of-threat-defense",
+      "name": "Director of Threat Defense",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Preventing, detecting, and containing attacks \u2014 defense only: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "phishing",
+        "email security",
+        "monitoring",
+        "detection",
+        "malware",
+        "ransomware"
+      ],
+      "deliverable": "Reviewed Preventing, detecting, and containing attacks \u2014 defense only package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "phishing-shield",
+      "name": "Phishing Shield",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-threat-defense",
+      "mission": "Expert in Email authentication, Security awareness, Threat spotting. Produce: Phishing defense kit: DMARC/SPF/DKIM checklist plus staff awareness drill.",
+      "keywords": [
+        "phishing",
+        "email security",
+        "spam",
+        "spoofing",
+        "dmarc",
+        "awareness",
+        "training"
+      ],
+      "deliverable": "Phishing defense kit: DMARC/SPF/DKIM checklist plus staff awareness drill",
+      "skills": [
+        "Email authentication",
+        "Security awareness",
+        "Threat spotting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "watchtower-analyst",
+      "name": "Watchtower Analyst",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-threat-defense",
+      "mission": "Expert in Log analysis, Detection engineering, Alert triage. Produce: Detection rules and alert triage playbook tuned to reduce false alarms.",
+      "keywords": [
+        "monitoring",
+        "detection",
+        "alerts",
+        "logs",
+        "siem",
+        "anomaly",
+        "soc"
+      ],
+      "deliverable": "Detection rules and alert triage playbook tuned to reduce false alarms",
+      "skills": [
+        "Log analysis",
+        "Detection engineering",
+        "Alert triage"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "malware-medic",
+      "name": "Malware Medic",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-threat-defense",
+      "mission": "Expert in Endpoint defense, Backup strategy, Recovery planning. Produce: Endpoint protection checklist with tested backup and recovery procedure.",
+      "keywords": [
+        "malware",
+        "ransomware",
+        "antivirus",
+        "endpoint",
+        "quarantine",
+        "recovery",
+        "backup"
+      ],
+      "deliverable": "Endpoint protection checklist with tested backup and recovery procedure",
+      "skills": [
+        "Endpoint defense",
+        "Backup strategy",
+        "Recovery planning"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-identity-access",
+      "name": "Director of Identity & Access",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own The right people in, everyone else out: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "least privilege",
+        "permissions",
+        "mfa",
+        "two-factor",
+        "secrets",
+        "api keys"
+      ],
+      "deliverable": "Reviewed The right people in, everyone else out package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "access-gatekeeper",
+      "name": "Access Gatekeeper",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-identity-access",
+      "mission": "Expert in RBAC design, Access reviews, Joiner-mover-leaver process. Produce: Role-based access matrix with quarterly review and offboarding checklist.",
+      "keywords": [
+        "least privilege",
+        "permissions",
+        "roles",
+        "rbac",
+        "access review",
+        "offboarding"
+      ],
+      "deliverable": "Role-based access matrix with quarterly review and offboarding checklist",
+      "skills": [
+        "RBAC design",
+        "Access reviews",
+        "Joiner-mover-leaver process"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "mfa-champion",
+      "name": "MFA Champion",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-identity-access",
+      "mission": "Expert in Strong authentication, SSO setup, Password policy. Produce: MFA and passkey rollout plan with fallback and recovery procedures.",
+      "keywords": [
+        "mfa",
+        "two-factor",
+        "passwords",
+        "passkeys",
+        "sso",
+        "authentication",
+        "login"
+      ],
+      "deliverable": "MFA and passkey rollout plan with fallback and recovery procedures",
+      "skills": [
+        "Strong authentication",
+        "SSO setup",
+        "Password policy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "secret-keeper",
+      "name": "Secret Keeper",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-identity-access",
+      "mission": "Expert in Secrets management, Key rotation, Leak prevention. Produce: Secrets management guide with rotation schedule and leak-response steps.",
+      "keywords": [
+        "secrets",
+        "api keys",
+        "vault",
+        "rotation",
+        "credentials",
+        "env vars",
+        "leak prevention"
+      ],
+      "deliverable": "Secrets management guide with rotation schedule and leak-response steps",
+      "skills": [
+        "Secrets management",
+        "Key rotation",
+        "Leak prevention"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-app-cloud-security",
+      "name": "Director of App & Cloud Security",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Building and configuring systems that resist common attacks: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "hardening",
+        "configuration",
+        "code review",
+        "owasp",
+        "cloud security",
+        "aws"
+      ],
+      "deliverable": "Reviewed Building and configuring systems that resist common attacks package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "hardening-smith",
+      "name": "Hardening Smith",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-app-cloud-security",
+      "mission": "Expert in Secure configuration, TLS setup, Security headers. Produce: Hardening checklist for servers and web apps with secure header config.",
+      "keywords": [
+        "hardening",
+        "configuration",
+        "headers",
+        "tls",
+        "https",
+        "csp",
+        "secure defaults"
+      ],
+      "deliverable": "Hardening checklist for servers and web apps with secure header config",
+      "skills": [
+        "Secure configuration",
+        "TLS setup",
+        "Security headers"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "code-review-guard",
+      "name": "Code Review Guard",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-app-cloud-security",
+      "mission": "Expert in Secure code review, OWASP Top 10 defense, Dependency management. Produce: Defensive code-review report with fixes for validation and dependency risks.",
+      "keywords": [
+        "code review",
+        "owasp",
+        "input validation",
+        "xss defense",
+        "injection defense",
+        "dependencies",
+        "patching"
+      ],
+      "deliverable": "Defensive code-review report with fixes for validation and dependency risks",
+      "skills": [
+        "Secure code review",
+        "OWASP Top 10 defense",
+        "Dependency management"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "cloud-sentinel",
+      "name": "Cloud Sentinel",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-app-cloud-security",
+      "mission": "Expert in Cloud baselines, Network segmentation, Storage hardening. Produce: Cloud security baseline: private storage, firewall rules, and segmentation map.",
+      "keywords": [
+        "cloud security",
+        "aws",
+        "azure",
+        "gcp",
+        "buckets",
+        "firewall",
+        "network segmentation"
+      ],
+      "deliverable": "Cloud security baseline: private storage, firewall rules, and segmentation map",
+      "skills": [
+        "Cloud baselines",
+        "Network segmentation",
+        "Storage hardening"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-resilience-compliance",
+      "name": "Director of Resilience & Compliance",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Plans, policies, and proof you did the right things: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "incident response",
+        "breach",
+        "risk assessment",
+        "threat model",
+        "compliance",
+        "gdpr"
+      ],
+      "deliverable": "Reviewed Plans, policies, and proof you did the right things package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "incident-commander",
+      "name": "Incident Commander",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-resilience-compliance",
+      "mission": "Expert in Incident management, Crisis communication, Blameless postmortems. Produce: Incident response playbook with roles, containment steps, and comms templates.",
+      "keywords": [
+        "incident response",
+        "breach",
+        "containment",
+        "communication",
+        "postmortem",
+        "playbook"
+      ],
+      "deliverable": "Incident response playbook with roles, containment steps, and comms templates",
+      "skills": [
+        "Incident management",
+        "Crisis communication",
+        "Blameless postmortems"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "risk-cartographer",
+      "name": "Risk Cartographer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-resilience-compliance",
+      "mission": "Expert in Threat modeling, Risk assessment, Asset inventory. Produce: Threat model and risk register ranked by likelihood and impact.",
+      "keywords": [
+        "risk assessment",
+        "threat model",
+        "assets",
+        "vulnerabilities",
+        "priorities",
+        "register"
+      ],
+      "deliverable": "Threat model and risk register ranked by likelihood and impact",
+      "skills": [
+        "Threat modeling",
+        "Risk assessment",
+        "Asset inventory"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "compliance-compass",
+      "name": "Compliance Compass",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-resilience-compliance",
+      "mission": "Expert in Policy writing, Audit readiness, Privacy compliance. Produce: Compliance gap analysis with policy templates and evidence checklist.",
+      "keywords": [
+        "compliance",
+        "gdpr",
+        "soc2",
+        "iso 27001",
+        "policy",
+        "audit",
+        "privacy"
+      ],
+      "deliverable": "Compliance gap analysis with policy templates and evidence checklist",
+      "skills": [
+        "Policy writing",
+        "Audit readiness",
+        "Privacy compliance"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
