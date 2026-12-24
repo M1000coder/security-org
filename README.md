@@ -2,7 +2,10 @@
 
 ![Aegis Defense Studio hero](assets/hero.svg)
 
-**Defensive security that keeps honest teams safe.**
+**Defensive security for honest teams: threats, identity, and response planned in order.**
+
+> Proof: 19 named agents from Phishing Shield to MFA Champion, defense-only guardrails, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
